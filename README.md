@@ -9,8 +9,7 @@ This work is part of a self-directed learning plan aimed at extending my RF comp
 learnt from my X-band CubeSat transverter thesis project by undertaking simulation-based RF circuit analysis using 
 an open-source tool, in this case Qucs-S.
 
-Each targets a key RF/microwave engineering design skill. For the matching network, bandpass filter, and quarter-wave transformer exercises, component values are derived from theory before simulation and then checked 
-against the simulated result. For the transistor characterisation exercise, the derived RF performance parameters, i.e., stability factor, gain, noise figure, are calculated from the manufacturer's S-parameter and noise-parameter 
+Each targets a key RF/microwave engineering design skill. For the matching network, bandpass filter, and quarter-wave transformer exercises, component values are derived from theory before simulation and then checked against the simulated result. For the transistor characterisation exercise, the derived RF performance parameters, i.e., stability factor, gain, noise figure, are calculated from the manufacturer's S-parameter and noise-parameter 
 data and checked against Qucs-S's simulated output, rather than derived from first principles:
 
 - **Impedance matching (L-match / C-match)** - designing L-match and C-match networks using S-parameter simulation to confirm the match at the design frequency
@@ -21,14 +20,14 @@ data and checked against Qucs-S's simulated output, rather than derived from fir
 ## Repository structure
 
 Qucs-S-RF-Foundations
-- 01-lc-impedance-matching/
-- 02-chebyshev-bandpass-filter/
-- 03-atf54143-s-parameter-characterisation/
-- 04-quarter-wave-transformer/
+- 01-LC-Impedance-Matching/
+- 02-Chebyshev-Bandpass-Filter/
+- 03-SAV-541+-S-Parameter-Characterisation/
+- 04-Quarter-Wave-Transformer/
 
 Each exercise folder is self-contained and includes:
 - The Qucs-S schematic (`.sch`)
-- A `results/` folder with the raw simulation dataset (`.dat`) and exported plots (`.png`)
+- A `Results/` folder with the raw simulation dataset (`.dat`) and exported plots (`.png`)
 - Its own `README.md` describing what was simulated, the theoretical analysis, and how the simulated result compares with the theory-based expectation
 
 ## Tools
